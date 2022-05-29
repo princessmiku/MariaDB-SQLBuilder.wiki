@@ -17,13 +17,13 @@ conn.table("myTable").delete()
 # Example Code
 ```python
 # delete with where
-result = connection.table("myTable").delete().where("id", 10).execute()
+connection.table("myTable").delete().where("id", 10).execute()
 
 # delete without where is not possible on this way, it wil throws an error
-result = connection.table("myTable").delete().execute()
+connection.table("myTable").delete().execute()
 # if you really want to delete all data in a table use this way
 # the true is important, otherwise it will also throw an error
-result = connection.table("myTable").delete().imSureImNotUseWhere(True).execute()
+connection.table("myTable").delete().imSureImNotUseWhere(True).execute()
 # but you can still get the sql this way
-result = connection.table("myTable").delete().get_sql()
+connection.table("myTable").delete().get_sql()
 ```
