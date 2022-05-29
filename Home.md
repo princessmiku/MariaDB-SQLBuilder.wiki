@@ -5,7 +5,7 @@ This library should make it easier to use SQL with Maria DB.
 With the MariaDB SQLBuilder you don't have to write SQL yourself anymore. Build the script over a class and run it afterwards.
 
 ### Pre Info
-The wiki is mostly translated by deepl, otherwise by myself which might not always be correct.
+The wiki is mostly translated by [DeepL](https://www.deepl.com/translator), otherwise by myself which might not always be correct.
 
 
 ### Importand notice
