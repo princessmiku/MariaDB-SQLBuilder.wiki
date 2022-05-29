@@ -1,4 +1,5 @@
 # General
+The default condition for the query is `AND`, `OR` is possible
 Normally the default condition is inserted when using the builder, for a better understanding examples are available
 
 If you use `AND` `OR` several times in a row without another condition in between, the last one will always be used.
