@@ -3,7 +3,9 @@ The libray offers the possibility to continuously extend the SQL script by retur
 With the execution this possibility is terminated. Example ends `get_sql()`, `execute()`, `fetchone()` or `fetchall()`. Endpoints are defined in the builders in the section endpoints. Repetable are defined in the section Repeatable.
 
 ### Example
-`conn.table("myTable").select("name, age, email").where("age", 20).where("name", "Benjamin").where("email", "benjamin@mail.com").fetchone()`
+```python
+conn.table("myTable").select("name, age, email").where("age", 20).where("name", "Benjamin").where("email", "benjamin@mail.com").fetchone()
+```
 
 -----
 
