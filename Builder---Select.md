@@ -26,3 +26,23 @@ conn.table("myTable").select("name, age, email")
 - `fetchone()`
 - `fetchall()`
 - `get_sql()`
+
+# Example Code
+```python
+# fetch one
+result = connection.table("myTable").select("*").fetchone()
+# fetch all
+result = connection.table("myTable").select("*").fetchall()
+
+# Select specific column/s
+result = connection.table("myTable").select("id").fetchall()
+result = connection.table("myTable").select("id, name, age, email").fetchall()
+
+# Select something with where
+result = connection.table("myTable").select("name, age, email").where("age", 25).fetchall()
+# Multiple where
+result = connection.table("myTable").select("name, age, email").where("age", 25).where("name", "Helgo").fetchall()
+
+# Use join (example)
+result = connection.table("myTable").select("name").join(InnerJoinBuilder("otherTable").condition("id", "otherId")).joinSelect("otherTable", "note").fetchall()
+```
