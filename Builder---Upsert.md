@@ -11,6 +11,11 @@ connection.table("myTable").upsert()
 - [all of conditions builder](https://github.com/princessmiku/MariaDB-SQLBuilder/wiki/Builder---Conditions)
 - `set(column: str, value: Union[str, int, None])` - set the data of a specific column
 
+# Endpoints
+
+- `execute()`
+- `get_sql()`
+
 # Example Code
 ```python
 # upsert
