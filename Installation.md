@@ -1,4 +1,4 @@
-# PIP Installtion
+# PIP Installation
 
 Install the package with pip
 ``pip install mariadb-sqlbuilder``
