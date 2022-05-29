@@ -1,12 +1,25 @@
 Select your data in your database
 
+# First
+To select certain columns list them in a string and separate them with a comma, to select all of them use `*`. <br>
+This is normal SQL
+
+## Example "All"
+```python
+conn.table("myTable").select("*")
+```
+## Example "Spefic"
+```python
+conn.table("myTable").select("name, age, email")
+```
+
 # Repeatable
 
 - [all of conditions builder](https://github.com/princessmiku/MariaDB-SQLBuilder/wiki/Builder---Conditions)
 - [all of base join extention](https://github.com/princessmiku/MariaDB-SQLBuilder/wiki/Builder---Base-Join-Extention)
 
-- `joinSelect(joinTable: str, column: str)`
-- `columnSelect(column: str):`
+- `joinSelect(joinTable: str, column: str)` - Works like in step first, it is only added to the existing column, but you have to specify the table of the join from which you want to select the column.
+- `columnSelect(column: str):` - Works like in step "first", it is only added to the existing column
 
 # Endpoints
 
