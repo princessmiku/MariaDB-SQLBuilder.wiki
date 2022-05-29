@@ -2,8 +2,10 @@ Conditions for your sql
 
 The default condition for the query is `AND`, `OR` is possible
 
-# Basic work
+# AND and OR
 Normally the default condition is inserted when using the builder, for a better understanding examples are available
+
+If you use `AND` `OR` several times in a row without another condition in between, the last one will always be used.
 
 ## Example
 Normaly
@@ -24,12 +26,20 @@ What it really looks like
 ```python
 conn.table("myTable").select("name, age, email").defaultOR().where("age", 20).OR().where("name", "Benjamin").OR().where("email", "benjamin@mail.com").fetchone()
 ```
-# Change default Condition
+## Change the AND/OR condition
+You can not only do everything with `and` `or`, but you can also address them separately to mix them.
+### Example
+```python
+conn.table("myTable").select("name, age, email").where("age", 20).OR().where("age", 25).fetchone()
+```
+Remember, the default condition has not been changed, so normally `AND` would be used, but we override it with `OR` at this point. This is also possible the other way around if you have set `OR` by default.
 
-## To AND
+## Change default AND/OR Condition
+
+### To AND
 
 - `defaultAND`
 
-## To OR
+### To OR
 
 - `defaultOR`
