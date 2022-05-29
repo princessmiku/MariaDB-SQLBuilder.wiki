@@ -2,6 +2,31 @@ Conditions for your sql
 
 The default condition for the query is `AND`, `OR` is possible
 
+# Repeatable
+## AND OR
+- `AND()`
+- `OR()`
+- `defaultAND()`
+- `defaultOR()`
+## WHERE
+- `where(column: str, value: Union[str, int], filter_operator: str)`
+- `whereIn(column: str, checkedList: tuple[str, int])`
+- `whereInNot(column: str, checkedList: tuple[str, int])`
+## Like
+- `like(column: str, value: Union[str, int])`
+- `likeNot(column: str, value: Union[str, int])`
+## Between
+- `between(column: str, value1: Union[str, int], value2: Union[str, int])`
+- `betweenNot(column: str, value1: Union[str, int], value2: Union[str, int])`
+## NULL and Booleans
+- `isNull(column: str)`
+- `isNotNull(column: str)`
+- `isTrue(column: str)`
+- `isNotTrue(column: str)`
+- `isFalse(column: str)`
+- `isNotFalse(column: str)`
+
+
 # AND and OR
 Normally the default condition is inserted when using the builder, for a better understanding examples are available
 
@@ -35,11 +60,12 @@ conn.table("myTable").select("name, age, email").where("age", 20).OR().where("ag
 Remember, the default condition has not been changed, so normally `AND` would be used, but we override it with `OR` at this point. This is also possible the other way around if you have set `OR` by default.
 
 ## Change default AND/OR Condition
+It is possible to set also between the default, this affects only new conditions
 
 ### To AND
 
-- `defaultAND`
+- `defaultAND()`
 
 ### To OR
 
-- `defaultOR`
+- `defaultOR()`
