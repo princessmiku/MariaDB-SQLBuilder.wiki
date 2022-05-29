@@ -1,4 +1,4 @@
-All general information about what the builders do can be found on the [official site](https://mariadb.com/kb/en/joining-tables-with-join-clauses/)
+All general information about what the joins do can be found on the [official site](https://mariadb.com/kb/en/joining-tables-with-join-clauses/)
 
 # Conditionless Join Builder
 ## CrossJoinBuilder
