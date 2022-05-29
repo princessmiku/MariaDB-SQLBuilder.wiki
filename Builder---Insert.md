@@ -19,7 +19,7 @@ conn.table("myTable").insert()
 # Example Code
 ```python
 # normal insert
-result = connection.table("myTable").insert().set("id", 10).set("age", 25).set("Name", "Helgo").execute()
+connection.table("myTable").insert().set("id", 10).set("age", 25).set("Name", "Helgo").execute()
 # insert ignore
-result = connection.table("myTable").insert().set("id", 10).ignore().execute()
+connection.table("myTable").insert().set("id", 10).ignore().execute()
 ```
