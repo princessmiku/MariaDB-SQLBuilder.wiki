@@ -21,15 +21,15 @@ connection.table("myTable").update()
 # Example Code
 ```python
 # update all
-result = connection.table("myTable").update().set("age", 25).execute()
+connection.table("myTable").update().set("age", 25).execute()
 # update multiple
-result = connection.table("myTable").update().set("age", 25).set("name", "Helgo").execute()
+connection.table("myTable").update().set("age", 25).set("name", "Helgo").execute()
 
 # update with where statements
-result = connection.table("myTable").update().set("age", 25).where("id", 10).execute()
+connection.table("myTable").update().set("age", 25).where("id", 10).execute()
 
 # update with join
 
-result = connection.table("myTable").update().set("age", 26).join(InnerJoinBuilder("otherTable").condition("id", "otherId")).joinSet("otherTable", "note", "Birthday today").execute()
+connection.table("myTable").update().set("age", 26).join(InnerJoinBuilder("otherTable").condition("id", "otherId")).joinSet("otherTable", "note", "Birthday today").execute()
 
 ```
