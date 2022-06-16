@@ -1,4 +1,4 @@
-First Step install it -> [click me](https://github.com/princessmiku/MariaDB-SQLBuilder/wiki/Installtion)
+First Step install it -> [click me](https://github.com/princessmiku/MariaDB-SQLBuilder/wiki/Installation)
 
 # Code
 ````python
