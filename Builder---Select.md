@@ -20,7 +20,6 @@ conn.table("myTable").select("name, age, email")
 
 - `joinSelect(joinTable: str, column: str)` - Works like in step ["first"](https://github.com/princessmiku/MariaDB-SQLBuilder/wiki/Builder---Select#first), it is only added to the existing column, but you have to specify the table of the join from which you want to select the column.
 - `columnSelect(column: str):` - Works like in step ["first"](https://github.com/princessmiku/MariaDB-SQLBuilder/wiki/Builder---Select#first), it is only added to the existing column
-- `set_json(json: str, pop: str)` - set data with a valid json, witch you can example get it with a select. Sub dict will default insert as a join, so do not forget when it is time to set a join builder. `Pop`- pop keys from the json, if you have joins in select that not should insert in a table.
 
 # Endpoints
 
