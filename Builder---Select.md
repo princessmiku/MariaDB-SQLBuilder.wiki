@@ -1,7 +1,7 @@
 Select your data in your database
 
 # First
-To select certain columns list them in a string and separate them with a comma, to select all of them use `*`. <br>
+To select certain columns list them in a string and separate them with a comma, to select all of them use `*` _not usable in connection with json_. <br>
 This is normal SQL
 
 ## Example "All"
@@ -26,6 +26,11 @@ conn.table("myTable").select("name, age, email")
 - `fetchone()`
 - `fetchall()`
 - `get_sql()`
+
+_after update 0.5.0_
+
+- `fetchone_json()`
+- `fetchall_json()`
 
 # Example Code
 ```python
